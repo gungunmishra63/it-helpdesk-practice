@@ -11,7 +11,7 @@ A practice project with 10 **simulated** support tickets. No real users or data.
 - **P1:** user blocked or security risk (target first response: 30 minutes)
 - **P2:** work affected, partial workaround
 - **P3:** routine request
-- ## Tickets
+## Tickets
 - [Account locked](HD-01.md)
 - [Forgotten password](HD-02.md)
 - [Mac FileVault recovery key](HD-03.md)

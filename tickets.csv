@@ -1,0 +1,11 @@
+id,title,category,priority
+HD-01,Account locked,Account,P1
+HD-02,Forgotten password,Account,P1
+HD-03,Mac asks for FileVault recovery key,Laptop,P1
+HD-04,Windows BitLocker recovery screen,Laptop,P1
+HD-05,Wi-Fi connected but no internet,Network,P2
+HD-06,Request for application access,Access,P3
+HD-07,Email not syncing,Application,P2
+HD-08,Suspicious email clicked,Security,P1
+HD-09,Printer not printing,Hardware,P3
+HD-10,Locked out again,Account,P1

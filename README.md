@@ -3,7 +3,7 @@
 A practice project with 10 **simulated** support tickets. No real users or data.
 
 ## Contents
-- `tickets/`: symptom, priority, troubleshooting steps and escalation for each ticket
+- `tickets/`: HD-01.md to HD-10.md: symptom, priority, troubleshooting steps and escalation for each ticket
 - `tickets.csv`: ticket list
 - `patterns.py`: counts tickets by category to show repeating problems
 
